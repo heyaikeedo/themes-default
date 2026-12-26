@@ -73,6 +73,12 @@
               {{ dp__('theme', 'button', 'Refund policy')  }}
             </a></li>
           {% endif %}
+
+          {% if cookie_consent.enabled|default(false) %}
+          <li><a href="#cookie-settings">
+              {{ dp__('theme', 'button', 'Cookie settings')  }}
+            </a></li>
+          {% endif %}
         </ul>
       </nav>
     </div>
