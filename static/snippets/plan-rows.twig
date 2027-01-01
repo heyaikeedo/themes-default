@@ -90,7 +90,8 @@
       memory: ['database', d__('theme', 'Conversation memory')],
       canvas: ['layout-sidebar-right-expand', d__('theme', 'Canvas')],
       ask_questions: ['help-circle', d__('theme', 'Clarifying questions')],
-      connectors: ['plug-connected', d__('theme', 'Connectors to your apps')]
+      connectors: ['plug-connected', d__('theme', 'Connectors to your apps')],
+      deep_research: ['telescope', d__('theme', 'Deep Research')]
     } %}
       {% if (f.tools[key].is_enabled ?? false) and (c.tools[key] ?? false) %}
         {% set rows = rows|merge([{icon: tool[0], label: tool[1], included: true}]) %}

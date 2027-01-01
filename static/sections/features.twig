@@ -32,6 +32,12 @@
     text: d__('theme', 'Get answers that draw on up-to-date information from the web.')
   },
   {
+    show: chat and (f.tools.deep_research.is_enabled ?? false),
+    icon: 'telescope',
+    title: dp__('theme', 'heading', 'Deep Research'),
+    text: d__('theme', 'Ask a question and get a report researched on the web, with its sources cited.')
+  },
+  {
     show: chat and (f.tools.connectors.is_enabled ?? false),
     icon: 'plug-connected',
     title: dp__('theme', 'heading', 'Connect your apps'),
